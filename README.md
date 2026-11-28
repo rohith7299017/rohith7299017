@@ -1,8 +1,6 @@
-- 👋 Hi, I’m @Rohith
-- 👀 I’m interested in using my knowledge to improve the quality of life of humans.
-- 🌱 I’m currently learning about LLMs and AI Agents to try to build my version of JARVIS.
-- 🧠 My hobby is Electronics and Nuclear Physics(If I had money I would try to build a mini reactor.)
-- 🌄 Solar Punk is my Goal.
+I’m @Rohith
+- 🌱 Learning about LLMs and AI Agents, Spring Boot and System Design.
+- 🌄 Solar Punk.
 - ⚡ Fun fact: STAY HARD.
 
 <!---
